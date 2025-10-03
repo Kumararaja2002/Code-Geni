@@ -26,6 +26,27 @@ This project is a simple Streamlit-based chatbot interface for interacting with 
 No environment variables are required. Ensure the local API is running at:
 http://localhost:11434/api/generate
 
+## Steps to Integrate the Model
+
+#### 1. Run the CodeGeni Model Locally
+Your app sends requests to:
+```
+http://localhost:11434/api/generate
+```
+So, you must:
+
+Download and install the CodeGeni model (likely via Ollama or a similar local LLM runner).
+Run it using a command like:
+```
+ollama run codegeni
+```
+
+#### 2. Ensure the API is Running
+Once the model is running, it should expose an endpoint at:
+```
+http://localhost:11434/api/generate
+```
+
 ## 🛠️ How to Run
 
 1. **Clone the repository:**
